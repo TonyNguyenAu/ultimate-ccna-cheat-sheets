@@ -1,0 +1,9 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#020617"/><stop offset=".5" stop-color="#0f172a"/><stop offset="1" stop-color="#082f49"/></linearGradient></defs>
+<rect width="1200" height="240" fill="url(#g)"/>
+<text x="60" y="90" font-family="Arial" font-size="46" fill="#67e8f9" font-weight="700">Ultimate CCNA Cheat Sheets</text>
+<text x="60" y="145" font-family="Arial" font-size="28" fill="#f9a8d4">Networking • Switching • Routing • Security • Labs • Troubleshooting</text>
+<text x="60" y="195" font-family="Arial" font-size="24" fill="#bbf7d0">#ToanNguyenITOz</text>
+<circle cx="1040" cy="105" r="55" fill="none" stroke="#67e8f9" stroke-width="5"/>
+<path d="M990 105h100M1040 55v100M1005 70l70 70M1075 70l-70 70" stroke="#f9a8d4" stroke-width="4"/>
+</svg>

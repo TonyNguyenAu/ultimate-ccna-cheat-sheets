@@ -1,0 +1,17 @@
+enable
+configure terminal
+hostname R1
+no ip domain-lookup
+enable secret class
+service password-encryption
+banner motd # Authorized Access Only #
+line console 0
+ password cisco
+ login
+ logging synchronous
+line vty 0 4
+ password cisco
+ login
+ transport input ssh
+end
+write memory
