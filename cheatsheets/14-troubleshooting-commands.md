@@ -13,6 +13,11 @@
 
 # 14. Troubleshooting Commands
 
+<p align="center">
+  <img src="../images/14-troubleshooting-commands.svg" alt="Troubleshooting illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 ping, traceroute, show, debug and OSI method.

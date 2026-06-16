@@ -13,6 +13,11 @@
 
 # 01. Network Fundamentals
 
+<p align="center">
+  <img src="../images/01-network-fundamentals.svg" alt="Network Fundamentals illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 OSI model, TCP/IP, encapsulation, Ethernet, ARP and ICMP.

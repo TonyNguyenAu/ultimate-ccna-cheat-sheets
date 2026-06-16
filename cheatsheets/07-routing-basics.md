@@ -13,6 +13,11 @@
 
 # 07. Routing Basics
 
+<p align="center">
+  <img src="../images/07-routing-basics.svg" alt="Routing Basics illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 Static routes, default routes, floating routes and route summarization.

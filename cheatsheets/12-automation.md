@@ -13,6 +13,11 @@
 
 # 12. Network Automation
 
+<p align="center">
+  <img src="../images/12-automation.svg" alt="Network Automation illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 REST API, JSON, YAML, Python and controller-based networking.

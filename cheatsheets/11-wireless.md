@@ -13,6 +13,11 @@
 
 # 11. Wireless
 
+<p align="center">
+  <img src="../images/11-wireless.svg" alt="Wireless Networking illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 SSID, WLAN, WPA2, WPA3, channels and roaming.

@@ -13,6 +13,11 @@
 
 # 08. OSPF
 
+<p align="center">
+  <img src="../images/08-ospf.svg" alt="OSPF illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 Areas, router ID, neighbours, DR/BDR and verification.

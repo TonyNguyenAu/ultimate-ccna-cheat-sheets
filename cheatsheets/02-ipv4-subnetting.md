@@ -13,6 +13,11 @@
 
 # 02. IPv4 Addressing and Subnetting
 
+<p align="center">
+  <img src="../images/02-ipv4-subnetting.svg" alt="IPv4 Subnetting illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 CIDR, VLSM, private IP, public IP, gateway and subnet masks.

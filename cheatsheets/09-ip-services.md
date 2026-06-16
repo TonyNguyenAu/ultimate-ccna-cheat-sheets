@@ -13,6 +13,11 @@
 
 # 09. IP Services
 
+<p align="center">
+  <img src="../images/09-ip-services.svg" alt="IP Services illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 DHCP, DNS, NTP, NAT, PAT, SNMP and Syslog.

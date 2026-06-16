@@ -13,6 +13,11 @@
 
 # 06. EtherChannel
 
+<p align="center">
+  <img src="../images/06-etherchannel.svg" alt="EtherChannel illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 LACP, PAgP, port-channel and verification commands.

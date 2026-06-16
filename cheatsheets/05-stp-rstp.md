@@ -13,6 +13,11 @@
 
 # 05. STP and RSTP
 
+<p align="center">
+  <img src="../images/05-stp-rstp.svg" alt="STP & RSTP illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 Root bridge, port roles, port states, BPDU Guard and Root Guard.

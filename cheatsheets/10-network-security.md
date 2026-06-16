@@ -13,6 +13,11 @@
 
 # 10. Network Security
 
+<p align="center">
+  <img src="../images/10-network-security.svg" alt="Network Security illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 ACL, extended ACL, SSH, AAA, DHCP Snooping and DAI.

@@ -13,6 +13,11 @@
 
 # 15. Last Minute Review
 
+<p align="center">
+  <img src="../images/15-last-minute-review.svg" alt="Last-Minute Review illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 Ports, STP, OSPF, ACL wildcard masks, IPv6 and exam tips.

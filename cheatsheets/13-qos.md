@@ -13,6 +13,11 @@
 
 # 13. QoS
 
+<p align="center">
+  <img src="../images/13-qos.svg" alt="Quality of Service illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 Classification, marking, queuing, policing, shaping and DSCP.

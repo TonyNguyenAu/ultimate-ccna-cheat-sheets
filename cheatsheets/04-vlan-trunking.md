@@ -13,6 +13,11 @@
 
 # 04. VLAN and Trunking
 
+<p align="center">
+  <img src="../images/04-vlan-trunking.svg" alt="VLAN & Trunking illustration" width="100%">
+</p>
+
+
 ## 🎯 Purpose
 
 Access ports, trunk ports, native VLAN, voice VLAN and DTP.

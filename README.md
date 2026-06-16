@@ -10,7 +10,29 @@
 
 A complete visual CCNA reference repository for **IT Support**, **Network Support**, **System Administration students**, and **Junior Network Engineers**.
 
-![Sample Cheat Sheet](images/ccna-cheat-sheet-sample.jpg)
+
+
+## 🎨 Original Topic Illustrations
+
+The repository uses a separate, original illustration for every cheat-sheet topic. The previously supplied Part 9 reference image is not included.
+
+| Part | Topic | Illustration |
+|---:|---|---|
+| 01 | [Network Fundamentals](cheatsheets/01-network-fundamentals.md) | [View SVG](images/01-network-fundamentals.svg) |
+| 02 | [IPv4 Subnetting](cheatsheets/02-ipv4-subnetting.md) | [View SVG](images/02-ipv4-subnetting.svg) |
+| 03 | [IPv6 Addressing](cheatsheets/03-ipv6.md) | [View SVG](images/03-ipv6.svg) |
+| 04 | [VLAN & Trunking](cheatsheets/04-vlan-trunking.md) | [View SVG](images/04-vlan-trunking.svg) |
+| 05 | [STP & RSTP](cheatsheets/05-stp-rstp.md) | [View SVG](images/05-stp-rstp.svg) |
+| 06 | [EtherChannel](cheatsheets/06-etherchannel.md) | [View SVG](images/06-etherchannel.svg) |
+| 07 | [Routing Basics](cheatsheets/07-routing-basics.md) | [View SVG](images/07-routing-basics.svg) |
+| 08 | [OSPF](cheatsheets/08-ospf.md) | [View SVG](images/08-ospf.svg) |
+| 09 | [IP Services](cheatsheets/09-ip-services.md) | [View SVG](images/09-ip-services.svg) |
+| 10 | [Network Security](cheatsheets/10-network-security.md) | [View SVG](images/10-network-security.svg) |
+| 11 | [Wireless Networking](cheatsheets/11-wireless.md) | [View SVG](images/11-wireless.svg) |
+| 12 | [Network Automation](cheatsheets/12-automation.md) | [View SVG](images/12-automation.svg) |
+| 13 | [Quality of Service](cheatsheets/13-qos.md) | [View SVG](images/13-qos.svg) |
+| 14 | [Troubleshooting](cheatsheets/14-troubleshooting-commands.md) | [View SVG](images/14-troubleshooting-commands.svg) |
+| 15 | [Last-Minute Review](cheatsheets/15-last-minute-review.md) | [View SVG](images/15-last-minute-review.svg) |
 
 ## 📚 Repository Contents
 
